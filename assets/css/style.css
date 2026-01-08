@@ -1,0 +1,43 @@
+:root{
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body: 'Poppins', sans-serif;
+}
+
+body{
+  font-family: var(--font-body);
+  background: #f6f7fb;
+  color: #111827;
+}
+
+h1,h2,h3,h4,h5{
+  font-family: var(--font-heading);
+}
+
+.card{
+  border: 0;
+  border-radius: 16px;
+}
+
+.shadow-soft{
+  box-shadow: 0 10px 30px rgba(17, 24, 39, 0.08);
+}
+
+.hero{
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.product-card{
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+.product-card:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 14px 40px rgba(17, 24, 39, 0.12);
+}
+
+.badge-soft{
+  background: rgba(13,110,253,.12);
+  color: #0d6efd;
+}
+
+a{ text-decoration: none; }
